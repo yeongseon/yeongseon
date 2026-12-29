@@ -1,30 +1,29 @@
-# Hi there 👋
+# Yeongseon Choe · 최영선
 
-I'm **Yeongseon Choe**, a software engineer based in Korea.
+**Software Engineer · Mentor**
 
-## About Me
+*Learn and share. Grow together.*
 
-- 🔭 I'm currently working on building great software
-- 🌱 I'm always learning and exploring new technologies
-- 💬 Ask me about Python, Backend Development, and Cloud Infrastructure
+I build open-source tools for cloud infrastructure and software development, share practical technical knowledge, and help teams turn ideas into working projects.
 
-## Tech Stack
+[Website](https://yeongseon.dev/) · [한국어](https://yeongseon.dev/ko/) · [Contact](https://yeongseon.dev/contact/)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+## Open source
 
-## GitHub Stats
+- [Azure Functions DX Toolkit](https://yeongseon.dev/azure-functions-python/) — Independent Python developer tooling for Azure Functions, including OpenAPI, validation, logging, diagnostics, and scaffolding.
+- [CUBRID Lab](https://github.com/cubrid-lab) — Database drivers, integrations, developer tooling, and Kubernetes operations for the CUBRID ecosystem.
+- [Azure Practical Guide Book](https://github.com/yeongseon/azure-functions-practical-guide) — Hands-on examples and guidance for learning, operating, and troubleshooting Azure Functions.
 
-[![Yeongseon's GitHub stats](https://github-readme-stats.vercel.app/api?username=yeongseon&show_icons=true&theme=default)](https://github.com/yeongseon)
+[More technical work](https://yeongseon.dev/tech/) · [Technical writing](https://yeongseon.dev/writing/)
 
-## Get in Touch
+## Mentoring & education
 
-- 📫 Email: [yeongseon.choe@gmail.com](mailto:yeongseon.choe@gmail.com)
-- 🐙 GitHub: [github.com/yeongseon](https://github.com/yeongseon)
+I mentor software and AI project teams through problem definition, technical decisions, implementation, and review. My activities include university projects, open-source contribution programs, technical talks, and practical education.
 
----
+[Mentoring projects](https://yeongseon.dev/education/projects/) · [Education & talks](https://yeongseon.dev/education/) · [Awards](https://yeongseon.dev/records/)
 
-*This README is powered by [GitHub Profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).*
+## Collaborate
+
+I welcome discussions on open-source software, Python and cloud tooling, databases, mentoring, and technical education.
+
+[Get in touch](https://yeongseon.dev/contact/) · [Email](mailto:yeongseon.choe@gmail.com)
